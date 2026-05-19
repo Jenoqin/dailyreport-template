@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="AI行业情报日报 - 每日精选AI领域重要资讯">
+  <title>AI情报日报 | Daily Intelligence Brief</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="main-header">
+    <div class="header-glow"></div>
+    <div class="header-content">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <circle cx="14" cy="14" r="12" stroke="url(#grad1)" stroke-width="2"/>
+            <circle cx="14" cy="14" r="6" fill="url(#grad1)" opacity="0.6"/>
+            <circle cx="14" cy="14" r="3" fill="#fff"/>
+            <defs>
+              <linearGradient id="grad1" x1="0" y1="0" x2="28" y2="28">
+                <stop offset="0%" stop-color="#6366f1"/>
+                <stop offset="100%" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>AI 情报日报</h1>
+          <span class="brand-sub">Intelligence Brief</span>
+        </div>
+      </div>
+      <div class="header-meta">
+        <div class="date-badge" id="date-badge">
+          <span class="date-day" id="date-day">19</span>
+          <span class="date-month" id="date-month">5月</span>
+        </div>
+      </div>
+    </div>
+    <div class="header-stats">
+      <div class="stat-pill">
+        <span class="stat-dot stat-dot--hot"></span>
+        <span id="total-count">12</span> 条情报
+      </div>
+      <div class="stat-pill">
+        <span class="stat-dot stat-dot--important"></span>
+        <span id="important-count">3</span> 条重要
+      </div>
+      <div class="stat-pill">
+        <span class="stat-dot stat-dot--new"></span>
+        实时更新
+      </div>
+    </div>
+  </header>
+
+  <!-- Category Filter -->
+  <nav class="category-nav" id="category-nav">
+    <div class="category-scroll">
+      <button class="category-chip active" data-category="all">
+        <span class="chip-icon">📡</span> 全部
+      </button>
+      <button class="category-chip" data-category="llm">
+        <span class="chip-icon">🧠</span> 大模型
+      </button>
+      <button class="category-chip" data-category="agent">
+        <span class="chip-icon">🤖</span> AI Agent
+      </button>
+      <button class="category-chip" data-category="chip">
+        <span class="chip-icon">⚡</span> 芯片算力
+      </button>
+      <button class="category-chip" data-category="robot">
+        <span class="chip-icon">🦾</span> 具身智能
+      </button>
+      <button class="category-chip" data-category="invest">
+        <span class="chip-icon">💰</span> 投融资
+      </button>
+      <button class="category-chip" data-category="policy">
+        <span class="chip-icon">📋</span> 政策监管
+      </button>
+      <button class="category-chip" data-category="app">
+        <span class="chip-icon">📱</span> 应用落地
+      </button>
+    </div>
+  </nav>
+
+  <!-- Key Insight Banner -->
+  <section class="insight-banner" id="insight-banner">
+    <div class="insight-glow"></div>
+    <div class="insight-label">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M8 1L10 6L15 6.5L11.5 10L12.5 15L8 12.5L3.5 15L4.5 10L1 6.5L6 6L8 1Z" fill="#fbbf24"/>
+      </svg>
+      今日核心洞察
+    </div>
+    <p class="insight-text" id="insight-text">
+      OpenAI 发布 GPT-5 Turbo，推理能力提升 40%，多模态理解达到新高度。同时 Google DeepMind 宣布 Gemini 2.5 Pro 开放 API 调用，AI 大模型军备竞赛进入白热化阶段。
+    </p>
+  </section>
+
+  <!-- News Feed -->
+  <main class="feed" id="news-feed">
+    <!-- News cells will be rendered here by JS -->
+  </main>
+
+  <!-- Detail Modal -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="detail-modal">
+      <div class="modal-header">
+        <button class="modal-close" id="modal-close" aria-label="关闭">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <!-- Detail content rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Summary -->
+  <footer class="footer" id="footer">
+    <div class="footer-content">
+      <div class="footer-line"></div>
+      <p class="footer-text">
+        由 <strong>OpenClaw</strong> 智能采集 · AI 情报分析引擎驱动
+      </p>
+      <p class="footer-date" id="footer-date">2026年5月19日 · 日报 #138</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
